@@ -1,0 +1,7 @@
+{
+  "name": "Nexus 2.0",
+  "description": "Autonomous learning platform on Solana using Gemini 1.5 Pro and ElevenLabs Conversational AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
